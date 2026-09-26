@@ -12,7 +12,7 @@ retention recommendations.
 
 > **Try it:** open [`index.html`](index.html) — a self-contained interactive
 > dashboard. No server, no install, no network connection required. It is also
-> published at **https://abdulbasit-ogunrinu.github.io/telco-customer-churn/**
+> published at **https://abdulbasit-ogunrinu.github.io/Telco-Customer-Churn/**
 
 ---
 
@@ -387,7 +387,7 @@ settings:
 **Settings → Pages → Build and deployment → Source: _Deploy from a branch_ →
 branch `main`, folder `/ (root)`**
 
-The site then appears at `https://abdulbasit-ogunrinu.github.io/telco-customer-churn/`
+The site then appears at `https://abdulbasit-ogunrinu.github.io/Telco-Customer-Churn/`
 within a minute or two.
 
 To publish an updated dashboard, regenerate it and commit the result:
