@@ -1,0 +1,14 @@
+# Core analysis
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+
+# Notebook visualisation
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Static dashboard generation
+plotly==7.0.0
+
+# Optional: only needed to run notebook.ipynb
+jupyterlab>=4.0.0

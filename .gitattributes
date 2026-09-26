@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.py   text diff=python
+*.md   text
+*.ipynb text
+*.csv  text
+*.html text
