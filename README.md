@@ -10,9 +10,8 @@ effect. This project analyses 7,043 historical customer records, builds and comp
 classification models, and converts the strongest statistical signals into concrete
 retention recommendations.
 
-> **Try it:** open [`index.html`](index.html) — a self-contained interactive
-> dashboard. No server, no install, no network connection required. It is also
-> published at **https://abdulbasit-ogunrinu.github.io/Telco-Customer-Churn/**
+> **Try it:** open **https://abdulbasit-ogunrinu.github.io/Telco-Customer-Churn/** — a self-contained interactive
+> dashboard. No server, no install, no network connection required.
 
 ---
 
